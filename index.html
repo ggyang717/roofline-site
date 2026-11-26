@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roofline: ASCII Parkour</title>
+<meta name="description" content="A first-person rooftop runner drawn entirely in text characters, for iPhone.">
+<style>
+:root{--bg:#000;--fg:#d6d6d6;--dim:#7a7a7a;--line:#2a2a2a;--o:#ff8a29}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono","PingFang SC","Noto Sans Mono CJK SC",monospace}
+main{max-width:760px;margin:0 auto;padding:28px 16px 48px}
+a{color:var(--o);text-decoration:none;border-bottom:1px dotted var(--o)}
+a:hover{color:#fff;border-color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:28px;color:var(--dim)}
+nav a{border:0;color:var(--fg)}
+nav a[aria-current]{color:var(--o)}
+nav a::before{content:"[ ";color:var(--dim)}nav a::after{content:" ]";color:var(--dim)}
+pre.title{margin:0 0 6px;font-size:clamp(6px,3.05vw,15px);line-height:1.1;color:#fff;overflow-x:auto;letter-spacing:0}
+.o{color:var(--o)}
+.tag{color:var(--dim);margin:0 0 26px}
+h1{font-size:20px;margin:0 0 6px;color:#fff}
+h2{font-size:15px;margin:34px 0 10px;color:#fff;text-transform:uppercase;letter-spacing:.06em}
+h2::before{content:"== ";color:var(--o)}
+h3{font-size:15px;margin:20px 0 4px;color:#fff}
+h3::before{content:"> ";color:var(--o)}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding:0;list-style:none}
+li{padding-left:2ch;text-indent:-2ch}
+li::before{content:"- ";color:var(--dim)}
+.rule{color:var(--line);margin:36px 0 0;overflow:hidden;white-space:nowrap}
+.lang{border-top:1px dashed var(--line);margin-top:40px;padding-top:8px}
+.meta{color:var(--dim)}
+footer{margin-top:44px;color:var(--dim);font-size:13px}
+.cta{display:inline-block;margin:6px 0 4px;padding:8px 14px;background:var(--o);color:#000;border:0;font-weight:700}
+.cta:hover{background:#fff;color:#000}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html" aria-current="page">Roofline</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<pre class="title" aria-label="ROOFLINE">####   ###   ###  #####  <span class="o">#     ##### #   # #####</span>
+#   # #   # #   # #      <span class="o">#       #   ##  # #    </span>
+#   # #   # #   # #      <span class="o">#       #   # # # #    </span>
+####  #   # #   # ####   <span class="o">#       #   #  ## #### </span>
+# #   #   # #   # #      <span class="o">#       #   #   # #    </span>
+#  #  #   # #   # #      <span class="o">#       #   #   # #    </span>
+#   #  ###   ###  #      <span class="o">##### ##### #   # #####</span></pre>
+<p class="tag">ASCII PARKOUR &middot; 天际线跑者 &middot; iPhone</p>
+
+<h1>Run the rooftops of a city made of text.</h1>
+<p>Roofline is a first-person rooftop runner. Every frame &mdash; rooftops, water tanks, cranes, rain, lightning, sunsets and moonlight &mdash; is drawn in text characters, rendered live on your iPhone with Metal.</p>
+<p><a class="cta" href="https://apps.apple.com/app/id6820585953">&gt;&gt;&gt; App Store</a></p>
+
+<h2>How it plays</h2>
+<ul>
+<li>Swipe to jump, slide and change lanes; tap to jump.</li>
+<li>Clean moves build flow, and flow makes you faster.</li>
+<li>Vault air-con units, slide under beams, take down rooftop guards, roll your landings.</li>
+<li>Three hearts per run: a serious mistake costs one and you keep running.</li>
+<li>Your best run comes back as an orange shadow. Draft behind it, overtake it, hold it off.</li>
+<li>Ziplines, dome rooftops, collapsing buildings, drone chases, rain and thunderstorms.</li>
+</ul>
+
+<h2>Modes</h2>
+<h3>Free</h3>
+<ul><li>Endless &mdash; the full game, as many runs as you like.</li></ul>
+<h3>Unlock All Modes (one-time purchase)</h3>
+<ul>
+<li>Daily Challenge &mdash; the same map for everyone each day.</li>
+<li>Time Trial &mdash; 4 fixed courses, 1&ndash;3 stars for your time.</li>
+<li>Zen &mdash; no hearts, no score, just run.</li>
+<li>Hardcore &mdash; one heart, no power-ups.</li>
+</ul>
+
+<h2>No strings</h2>
+<ul>
+<li>No ads, no subscriptions, no account.</li>
+<li>No data collected. Records stay on your iPhone.</li>
+<li>Game Center leaderboards and achievements, if you want them.</li>
+<li>Portrait. iOS 17 or later.</li>
+</ul>
+
+<div class="lang" lang="zh-Hans">
+<h2>天际线跑者</h2>
+<p>第一人称屋顶跑酷。整座城市都用字符画成，由 Metal 在 iPhone 上实时渲染。滑动跳跃、滑铲、换道，攒「流」越跑越快；每局三颗心；追你自己最好一局的橙色影子。</p>
+<ul>
+<li>免费：无尽模式，想跑多少局都行。</li>
+<li>一次性「解锁全部模式」：每日挑战、计时赛（4 条固定赛道、1&ndash;3 星）、禅模式（不扣心、不计分）、硬核一心（一颗心、无道具）。</li>
+<li>无广告、无订阅、无需账号；不收集任何数据。</li>
+<li>支持 Game Center 排行榜和成就。竖屏，iOS 17 及以上。</li>
+</ul>
+<p><a href="support.html">支持与常见问题</a> &middot; <a href="privacy.html">隐私政策</a></p>
+</div>
+<p class="rule">----------------------------------------+---------------------------------------+---------------------------------------</p>
+<footer>&copy; 2026 Zhengyang Zhuang &middot; <a href="mailto:1091976732@qq.com">1091976732@qq.com</a></footer>
+</main>
+</body>
+</html>
