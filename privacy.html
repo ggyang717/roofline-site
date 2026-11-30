@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Roofline</title>
-<meta name="description" content="Roofline privacy policy: no data collected.">
+<meta name="description" content="Roofline privacy policy: anonymous game statistics only (can be turned off), no ads, no tracking, no personal data.">
 <style>
 :root{--bg:#000;--fg:#d6d6d6;--dim:#7a7a7a;--line:#2a2a2a;--o:#ff8a29}
 *{box-sizing:border-box}
@@ -41,50 +41,80 @@ footer{margin-top:44px;color:var(--dim);font-size:13px}
 <main>
 <nav><a href="index.html">Roofline</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">Roofline: ASCII Parkour (天际线跑者) &middot; Effective date: 2026-11-26</p>
+<p class="meta">Roofline: ASCII Parkour (天际线跑者) &middot; Effective date: 2026-11-26 &middot; Last updated: 2026-11-30</p>
 
 <h2>Summary</h2>
-<p>Roofline does not collect, store or share any personal data. There are no accounts, no servers, no ads, no analytics and no third-party SDKs.</p>
+<p>Roofline sends anonymous game statistics to help us improve the game. It does not collect your name, email or any other personal information. There are no ads, no tracking and no accounts. You can turn the statistics off at any time in Settings.</p>
 
 <h2>Data on your device</h2>
-<p>Your records, shadow runs, missions, achievements and settings are saved only on your iPhone. They never leave the device and the developer cannot see them. Deleting the app deletes this data; you can also erase it with "Wipe Records" in the game's Settings.</p>
+<p>Your records, shadow replays, mission progress, achievements and settings are saved only on your iPhone. Apart from the anonymous statistics below (and Game Center, if you use it), they are not sent anywhere. Deleting the app deletes this data; you can also erase it with "Wipe Records" in the game's Settings.</p>
+
+<h2>Anonymous game statistics</h2>
+<p>To improve the game (difficulty, bugs and performance), Roofline sends anonymous statistics to the developer's own server:</p>
+<ul>
+<li>One summary per run: mode, distance, score, duration, what ended the run, hearts lost and their causes, runner level, perk chips and color theme in use.</li>
+<li>Performance: frame rate and slow frames, the iPhone's thermal state, whether Low Power Mode is on, shader compile time and render failures.</li>
+<li>Missions completed, shard-shop purchases, views of the unlock screen, and the result of purchases and restores, including the price and currency.</li>
+<li>With each batch: device model, iOS version, app version and build, language and region settings, session start, whether it is an App Store, TestFlight or development build, and a random install identifier created by the app itself. This identifier is not your device ID or advertising ID, is not linked to you, and changes if you reinstall the app.</li>
+</ul>
+<p>These statistics are used only to improve the game. They are never sold and never used for advertising or tracking.</p>
+<p><b>Turn it off:</b> Settings &rarr; About &rarr; "Share anonymous stats". It is on by default; turning it off deletes any statistics still waiting on the phone and stops recording and sending immediately.</p>
+<p>The statistics go to the developer's own endpoint hosted on Cloudflare (Cloudflare Workers and D1), are only readable by the developer, and are not shared with anyone. The server does not store your IP address. No third-party analytics SDK is used.</p>
+
+<h2>What we do not collect</h2>
+<p>No name, email address, contacts, location or advertising identifier (IDFA). No ads, no tracking across other apps or websites, no tracking permission prompt, no accounts and no servers of our own.</p>
 
 <h2>Game Center</h2>
-<p>Game Center is optional. If you are signed in, your scores, times and achievements are sent to Apple's Game Center so they can appear on leaderboards. This is handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>; the developer does not receive your Game Center identity or any other information about you.</p>
+<p>Game Center is optional. If you are signed in, your scores, times and achievements are sent to Apple's Game Center so they can appear on leaderboards. This is handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>; the developer does not receive your Game Center identity or other information about you through Game Center.</p>
 
 <h2>Purchases</h2>
-<p>The one-time "Unlock All Modes" purchase is processed by Apple through the App Store. The developer does not receive your payment details, Apple ID or any personal information. The app only checks with the App Store whether the purchase is active.</p>
+<p>The one-time "Unlock All Modes" purchase is processed by Apple through the App Store. The developer does not receive your payment details, Apple ID or any personal information. The app checks with the App Store whether the purchase is active, and sends an anonymous statistic with the result of a purchase or restore (see above).</p>
 
 <h2>Children</h2>
-<p>The app does not knowingly collect information from anyone, including children.</p>
+<p>The app does not collect personal information from anyone, including children. The anonymous statistics above contain no personal information and can be turned off in Settings.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
 
 <h2>Contact</h2>
 <p><a href="mailto:1091976732@qq.com">1091976732@qq.com</a></p>
 
 <div class="lang" lang="zh-Hans">
 <h1>隐私政策</h1>
-<p class="meta">天际线跑者（Roofline: ASCII Parkour）&middot; 生效日期：2026-11-26</p>
+<p class="meta">天际线跑者（Roofline: ASCII Parkour）&middot; 生效日期：2026-11-26 &middot; 最后更新：2026-11-30</p>
 
 <h2>概要</h2>
-<p>「天际线跑者」不收集、不存储、不分享任何个人数据。没有账号、没有服务器、没有广告、没有统计分析，也没有任何第三方 SDK。</p>
+<p>「天际线跑者」会发送匿名的游戏统计，用来改进游戏。它不收集你的姓名、邮箱或其他任何个人信息。没有广告、不追踪你、没有账号。你随时可以在设置里关掉统计。</p>
 
 <h2>本机数据</h2>
-<p>你的纪录、影子回放、任务、成就和设置只保存在你的 iPhone 上，不会离开设备，开发者也看不到。删除 App 就会删除这些数据；也可以在游戏设置里用「清空纪录」清除。</p>
+<p>你的纪录、影子回放、任务进度、成就和设置只保存在你的 iPhone 上。除了下面说的匿名统计（以及你使用 Game Center 时），这些数据不会发到任何地方。删除 App 就会删除这些数据；也可以在游戏设置里用「清空纪录」清除。</p>
+
+<h2>匿名游戏统计</h2>
+<p>为了改进游戏（难度、bug 和性能），「天际线跑者」把匿名统计发到开发者自己的服务器：</p>
+<ul>
+<li>每局一条汇总：模式、距离、得分、用时、这一局怎么结束的、扣了几颗心和原因、跑者等级、正在用的特性芯片和配色。</li>
+<li>性能：帧率和掉帧、iPhone 的发热状态、是否开了低电量模式、着色器编译用时和画面准备失败。</li>
+<li>完成的任务、碎片商店的购买、打开解锁页的次数，以及购买和恢复购买的结果（含价格和币种）。</li>
+<li>每批数据附带：设备型号、iOS 版本、App 版本和构建号、语言和地区设置、会话开始、是 App Store / TestFlight / 开发版，以及 App 自己生成的随机安装标识。这个标识不是设备 ID 或广告标识，和你本人无关，重装 App 就会换一个。</li>
+</ul>
+<p>这些统计只用来改进游戏，绝不出售，也绝不用于广告或追踪。</p>
+<p><b>关掉统计：</b>设置 &rarr; 关于 &rarr;「分享匿名统计」。默认开启；关掉后，手机上还没发出去的统计会立即删除，之后不再记录、不再发送。</p>
+<p>这些统计发到开发者自己的接收端（托管在 Cloudflare 的 Workers 和 D1 上），只有开发者能看到，不与任何人分享；服务器不保存你的 IP 地址。没有使用任何第三方统计 SDK。</p>
+
+<h2>不收集的内容</h2>
+<p>不收集姓名、邮箱、通讯录、位置或广告标识（IDFA）。没有广告，不跨 App 或网站追踪你，不弹追踪授权提示，没有账号，也没有我们自己的服务器。</p>
 
 <h2>Game Center</h2>
-<p>Game Center 是可选的。如果你登录了 Game Center，你的分数、用时和成就会发送到 Apple 的 Game Center，用于显示排行榜。这部分由 Apple 按照 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a> 处理，开发者收不到你的 Game Center 身份或其他任何信息。</p>
+<p>Game Center 是可选的。如果你登录了 Game Center，你的分数、用时和成就会发送到 Apple 的 Game Center，用于显示排行榜。这部分由 Apple 按照 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a> 处理，开发者不会通过 Game Center 拿到你的身份或其他信息。</p>
 
 <h2>购买</h2>
-<p>一次性购买「解锁全部模式」由 Apple 通过 App Store 处理。开发者收不到你的付款信息、Apple ID 或任何个人信息。App 只向 App Store 查询这笔购买是否有效。</p>
+<p>一次性购买「解锁全部模式」由 Apple 通过 App Store 处理。开发者收不到你的付款信息、Apple ID 或任何个人信息。App 会向 App Store 查询这笔购买是否有效，并把购买 / 恢复购买的结果作为一条匿名统计发送（见上文）。</p>
 
 <h2>儿童</h2>
-<p>本 App 不会有意收集任何人（包括儿童）的信息。</p>
+<p>本 App 不收集任何人（包括儿童）的个人信息。上面说的匿名统计不含个人信息，可以在设置里关掉。</p>
 
 <h2>变更</h2>
-<p>如本政策有变更，新版本会发布在本页并更新生效日期。</p>
+<p>如本政策有变更，新版本会发布在本页并更新日期。</p>
 
 <h2>联系</h2>
 <p><a href="mailto:1091976732@qq.com">1091976732@qq.com</a></p>
